@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard AES — Itaúna · 1º Quadrimestre 2026</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="layout">
+        <aside class="sidebar">
+            <div class="logo">SECRETARIA DE SAÚDE <span>QUADRIMESTRE</span></div>
+            <div class="nav-item active"><span>&#x1F4CA;</span> RESUMO GERAL</div>
+            <div class="nav-item"><span>&#x1F3E5;</span> CEMO</div>
+            <div class="nav-item"><span>&#x1F48A;</span> FARMÁCIA</div>
+            <div class="nav-item"><span>&#x1F9B7;</span> ODONTOLOGIA</div>
+            <div class="nav-item"><span>&#x1F9E0;</span> SAÚDE MENTAL</div>
+            <div class="nav-item"><span>&#x1FA7A;</span> AAE</div>
+        </aside>
+        <div class="main">
+            <div class="topbar">
+                <h1>RQDA: <span>RESUMO DO QUADRIMESTRE ANTERIOR — 2026</span></h1>
+                <div class="filters">
+                    <div class="fg"><label>Período</label><select>
+                            <option>1º Quad. 2026</option>
+                        </select></div>
+                    <div class="fg"><label>Área</label><select>
+                            
+                            <option>AES-CEMO</option>
+                            <option>AES-FARMÁCIA</option>
+                            <option>AES-ODONTO</option>
+                            <option>AES-SM</option>
+                            <option>AES-AAE</option>
+                            <option>VIAM</option>
+                            <option>VIEP</option>
+                        </select></div>
+                    <div class="fg"><label>Diretrizes</label><select>
+                            <option>TODAS</option>
+                        </select></div>
+                    <div class="fg"><label>Unidade</label><select>
+                            <option>NÚMERO</option>
+                            <option>PERCENTUAL</option>
+                        </select></div>
+                </div>
+            </div>
+            <div class="content">
+                <div class="kpi-row">
+                    <div class="kpi kpi-blue">
+                        <div class="kpi-label">TOTAL DE INDICADORES</div>
+                        <div class="kpi-val">70</div>
+                    </div>
+                    <div class="kpi kpi-purple">
+                        <div class="kpi-label">DIRETRIZES</div>
+                        <div class="kpi-val">30</div>
+                    </div>
+                    <div class="kpi kpi-pink">
+                        <div class="kpi-label">OBJETIVOS</div>
+                        <div class="kpi-val">82</div>
+                    </div>
+                    <div class="kpi kpi-orange">
+                        <div class="kpi-label">TOTAL DE GERÊNCIAS</div>
+                        <div class="kpi-val">14</div>
+                    </div>
+                </div>
+                <div class="row2">
+                    <div class="pnl">
+                        <div class="pnl-title">OBJETIVOS<span class="badge">82 OBJETIVOS</span></div>
+                        <div class="obj-list">
+                            <p><strong style="color:#4d9fff">1.1</strong> EXPANDIR A OFERTA E REDUZIR O TEMPO DE ESPERA PARA CONSULTAS E EXAMES ESPECIALIZADOS.</p>
+                            <p><strong style="color:#4d9fff">1.2</strong> FORTALECER A ORGANIZAÇÃO E A EFICIÊNCIA DO CUIDADO ESPECIALIZADO.</p>
+                            <p><strong style="color:#4d9fff">1.3</strong> QUALIFICAR O ACOLHIMENTO E A EXPERIÊNCIA DO USUÁRIO NA ATENÇÃO ESPECIALIZADA.</p>
+                            <p><strong style="color:#4d9fff">2.1</strong> AMPLIAR A COBERTURA E A CAPACIDADE RESOLUTIVA DO SAD (SERVIÇO DE ATENÇÃO DOMICILIAR).</p>
+                            <p><strong style="color:#4d9fff">3.1</strong> FORTALECER O DIAGNÓSTICO PRECOCE E A PREVENÇÃO DAS ISTs.</p>
+                            <p><strong style="color:#4d9fff">4.1</strong> REESTRUTURAR E QUALIFICAR O SERVIÇO DE ATENÇÃO À PESSOA COM ESTOMIA(SASPO).</p>
+                            <p><strong style="color:#4d9fff">5.1</strong> QUALIFICAR PROCESSOS, PROTOCOLOS E TECNOLOGIA NO LABORATÓRIO DE ANÁLISES CLÍNICAS.</p>
+                            <p><strong style="color:#4d9fff">6.1</strong> REESTRUTURAR FISICAMENTE O CEMO PARA MELHOR ACOLHIMENTO, ACESSO E QUALIDADE DO ATENDIMENTO.</p>
+                            <p><strong style="color:#34d399">7.1</strong> ESTRUTURAR E DESCENTRALIZAR OS SERVIÇOS DE ASSISTÊNCIA FARMACÊUTICA PARA AMPLIAR O ACESSO DA POPULAÇÃO AOS MEDICAMENTOS.</p>
+                            <p><strong style="color:#34d399">7.2</strong> GARANTIR A DISPONIBILIDADE DE MEDICAMENTOS E A GESTÃO QUALIFICADA DO USO RACIONAL.</p>
+                            <p><strong style="color:#2dd4bf">8.1</strong> QUALIFICAR OS PROFISSIONAIS DA EQUIPE ODONTOLÓGICA POR MEIO DE CAPACITAÇÃO E MATRICIAMENTO.</p>
+                            <p><strong style="color:#2dd4bf">8.2</strong> MELHORAR A INFRAESTRUTURA E A INFORMATIZAÇÃO DOS SERVIÇOS ODONTOLÓGICOS.</p>
+                            <p><strong style="color:#2dd4bf">8.3</strong> GARANTIR O ACESSO E A AMPLIAÇÃO DA OFERTA DE PROCEDIMENTOS ODONTOLÓGICOS ESPECIALIZADOS E INCLUSIVOS.</p>
+                            <p><strong style="color:#a855f7">9.1</strong> GARANTIR A ESTRUTURA FÍSICA ADEQUADA DOS SERVIÇOS DE SAÚDE MENTAL.</p>
+                            <p><strong style="color:#a855f7">9.2</strong> ASSEGURAR EQUIPES TÉCNICAS MÍNIMAS PARA FUNCIONAMENTO DOS SERVIÇOS.</p>
+                            <p><strong style="color:#a855f7">9.3</strong> EXPANSÃO DA REDE DE SAÚDE MENTAL.</p>
+                            <p><strong style="color:#a855f7">9.4</strong> AMPLIAR O ACESSO AOS SERVIÇOS DE SAÚDE MENTAL EM HORÁRIOS ALTERNATIVOS.</p>
+                            <p><strong style="color:#a855f7">10.1</strong> PROMOVER FORMAÇÃO CONTINUADA PARA PROFISSIONAIS DA SAÚDE MENTAL.</p>
+                            <p><strong style="color:#a855f7">10.2</strong> ESTIMULAR A INTEGRAÇÃO ENTRE RAPS E APS.</p>
+                            <p><strong style="color:#a855f7">10.3</strong> AMPLIAR A FORMAÇÃO INTERSETORIAL EM SAÚDE MENTAL.</p>
+                            <p><strong style="color:#a855f7">11.1</strong> FAVORECER A DESCENTRALIZAÇÃO DOS ATENDIMENTOS PARA A APS.</p>
+                            <p><strong style="color:#a855f7">11.2</strong> GARANTIR ACOMPANHAMENTO DOS CASOS NO TERRITÓRIO E DAS FAMÍLIAS.</p>
+                            <p><strong style="color:#a855f7">12.1</strong> IMPLANTAR PROGRAMA DE ATENÇÃO E CUIDADO EM SAÚDE MENTAL PARA TRABALHADORES DA SAÚDE.</p>
+                            <p><strong style="color:#a855f7">12.2</strong> REFORÇAR A REDE DE APOIO MULTIPROFISSIONAL AOS SERVIDORES.</p>
+                            <p><strong style="color:#a855f7">13.1</strong> AMPLIAR A VISIBILIDADE E A DIVULGAÇÃO DOS SERVIÇOS DE SAÚDE MENTAL.</p>
+                            <p><strong style="color:#a855f7">13.2</strong> FAVORECER ATIVIDADES DE CONVIVÊNCIA COMUNITÁRIA E FORTALECIMENTO DE VÍNCULOS.</p>
+                            <p><strong style="color:#fb923c">14.1</strong> REVISAR E PADRONIZAR FLUXOS DE ATENDIMENTO NO AAE.</p>
+                            <p><strong style="color:#fb923c">14.2</strong> GARANTIR EQUIPE MÍNIMA PARA FUNCIONAMENTO DO AAE.</p>
+                            <p><strong style="color:#fb923c">15.1</strong> LINHA DE CUIDADO PRÉ-NATAL DE ALTO RISCO (PNAR).</p>
+                            <p><strong style="color:#fb923c">15.2</strong> LINHA DE CUIDADO CRIANÇA DE ALTO RISCO.</p>
+                            <p><strong style="color:#fb923c">15.3</strong> LINHA DE CUIDADO PROPEDÊUTICA DE CÂNCER DE MAMA.</p>
+                            <p><strong style="color:#fb923c">15.4</strong> LINHA DE CUIDADO PROPEDÊUTICA DE CÂNCER UTERINO.</p>
+                            <p><strong style="color:#fb923c">15.5</strong> LINHA DE CUIDADO HIPERDIA - HIPERTENSOS E DIABÉTICOS.</p>
+                            <p><strong style="color:#fb923c">16.1</strong> OFERTAR CONSULTAS ESPECIALIZADAS AOS MUNICÍPIOS DA MICRO DE ITAÚNA.</p>
+                            <p><strong style="color:#fb923c">17.1</strong> ESTRUTURAR O PROCESSO DE OCI NO AAE.</p>
+                            <p><strong style="color:#fb923c">17.2</strong>QUALIFICAR A EQUIPE EXECUTORA DE OCI.</p>
+                            <p><strong style="color:#f472b6">18.1</strong> MONITORAR E RESPONDER A SITUAÇÕES DE RISCO RELACIONADAS A DESESTRES NATURAIS E ACIDENTES AMBIENTAIS.</p>
+                            <p><strong style="color:#f472b6">18.2</strong> QUALIFICAR O MONITORAMENTO DA ÁGUA E ABASTECIMENTO NO MUNICÍPIO.</p>
+                            <p><strong style="color:#f472b6">18.3</strong> GARANTIR A CAPACITAÇÃO E ESTRUTURA PARA A EQUIPE DE VIGILÂNCIA AMBIENTAL.</p>
+                            <p><strong style="color:#f472b6">18.4</strong> MONITORAR E GERENCIAR BARRAGENS DE MINERAÇÃO E DE ÁGUA NO MUNICÍPIO.</p>
+                            <p><strong style="color:#f472b6">19.1</strong> PROMOVER AÇÕES DE PREVENÇÃO E CONTROLE DAS ZOONOSES E ARBOVIROSES.</p>
+                            <p><strong style="color:#f472b6">19.2</strong> GARANTIR A CONTINUIDADE E AMPLIAÇÃO DAS POLÍTICAS DE BEM-ESTAR ANIMAL.</p>
+                            <p><strong style="color:#f472b6">19.3</strong> MONITORAR E QUALIFICAR O ATENDIMENTO ÀS ZOONOSES NO MUNICÍPIO.</p>
+                            <p><strong style="color:#f472b6">20.1</strong> FORTALECER A ESTRUTURA LABORATORIAL DE VIGILÂNCIA AMBIENTAL.</p>
+                            <p><strong style="color:#fbbf24">21.1</strong> NOTIFICAÇÃO E REGISTRO DE DOENÇAS DE NOTIFICAÇÃO COMPULSÓRIA.</p>
+                            <p><strong style="color:#fbbf24">21.2</strong> INVESTIGAÇÃO DE ÓBITOS E EVENTOS RELEVANTES.</p>
+                            <p><strong style="color:#fbbf24">21.3</strong> INVESTIGAÇÃO E MONITORAMENTO DE DOENÇAS EXANTEMÁTICAS E OUTROS AGRAVOS.</p>
+                            <p><strong style="color:#fbbf24">22.1</strong>  COBERTURA VACINAL EM CRIANÇAS DE 0 A 1 ANO.</p>
+                            <p><strong style="color:#fbbf24">22.2</strong> COBERTURA VACINAL EM CRIANÇAS DE 1 A 2 ANOS.</p>
+                            <p><strong style="color:#fbbf24">22.3</strong> MONITORAMENTO E REGISTRO DAS VACINAS APLICADAS.</p>
+                            <p><strong style="color:#fbbf24">23.1</strong> EDUCAÇÃO EM SAÚDE EM ESCOLAS E EMPRESAS.</p>
+                            <p><strong style="color:#fbbf24">23.2</strong> MOBILIZAÇÃO SOCIAL E CAMPANHAS DE PREVENÇÃO.</p>
+                            <p><strong style="color:#fbbf24">24.1</strong> PROTOCOLOS E MONITORAMENTO CONJUNTO.</p>
+                            <p><strong style="color:#fbbf24">24.2</strong> PRODUÇÃO E DIVULGAÇÃO DE INFORMAÇÕES EPIDEMIOLÓGICAS.</p>
+                            <p><strong style="color:#00d4ff">25.1</strong> IMPLANTAR E QUALIFICAR SISTEMAS E FERRAMENTAS DIGITAIS DA VIGILÂNCIA SANITÁRIA.</p>
+                            <p><strong style="color:#00d4ff">25.2</strong> AMPLIAR E QUALIFICAR AS AÇÕES DE LICENCIAMENTO, FISCALIZAÇÃO E INSPEÇÃO.</p>
+                            <p><strong style="color:#00d4ff">25.3</strong> MONITORAMENTO, CONTROLE DE RISCOS À SAÚDE E ATENDIMENTO A DEMANDAS EXTERNAS.</p>
+                            <p><strong style="color:#00d4ff">25.4</strong> CAPACITAÇÃO, EDUCAÇÃO EM SAÚDE E ARTICULAÇÃO INSTITUCIONAL.</p>
+                            <p><strong style="color:#f472b6">26.1</strong> QUALIFICAR E HUMANIZAR O ATENDIMENTO DOS PROFISSIONAIS ENVOLVIDOS NO TRANSPORTE SANITÁRIO.</p>
+                            <p><strong style="color:#f472b6">26.2</strong> MODERNIZAR E AMPLIAR A FROTA DE VEÍCULOS PARA TRANSPORTE SANITÁRIO.</p>
+                            <p><strong style="color:#f472b6">26.3</strong> GARANTIR O CONTROLE E A GESTÃO OFICIENTE DO TRANSPORTE SANITÁRIO E TFD.</p>
+                            <p><strong style="color:#fb923c">27.1</strong> APRIMORAR A REGULAÇÃO MÉDICA, O CONTROLE DA PROGRAMAÇÃO PACTUADA E INTERLIGADA (PPI) E A GESTÃO DA OFERTA DE SERVIÇOS.</p>
+                            <p><strong style="color:#fb923c">27.2</strong> GARANTIR A QUALIDADE, AUDITORIA E MONITORAMENTO DOS PROCEDIMENTOS, CONTRATOS E CONTAS HOSPITALARES.</p>
+                            <p><strong style="color:#fb923c">27.3</strong> CAPACITAR OS PROFISSIONAIS ENVOLVIDOS NOS PROCESSOS DE REGULAÇÃO PARA QUALIFICAR A GESTÃO CLÍNICA E OPERACIONAL.</p>
+                            <p><strong style="color:#fb923c">27.4</strong> MELHORAR A RESOLUBILIDADE E A EFICIÊNCIA DOS SERVIÇOS HOSPITALARES DE MÉDIA E ALTA COMPLEXIDADE NA MICRORREGIÃO E MACRORREGIÃO.</p>
+                            <p><strong style="color:#34d399">28.1</strong> DIGITALIZAÇÃO, INOVAÇÃO E CAPACITAÇÃO NA APS.</p>
+                            <p><strong style="color:#34d399">28.2</strong> ACOMPANHAMENTO CONTÍNUO DA POPULAÇÃO E ATENÇÃO ESPECIAL A GRUPOS PRIORITÁRIOS.</p>
+                            <p><strong style="color:#34d399">28.3</strong> SAÚDE MATERNO-INFANTIL.</p>
+                            <p><strong style="color:#34d399">28.4</strong> ATENÇÃO AO ADULTO COM DOENÇAS CRÔNICAS.</p>
+                            <p><strong style="color:#34d399">28.5</strong> ATENÇÃO AO IDOSO.</p>
+                            <p><strong style="color:#34d399">28.6</strong> SAÚDE DA MULHER E PREVENÇÃO DE CÂNCER.</p>
+                            <p><strong style="color:#34d399">28.7</strong> ATENÇÃO ODONTOLÓGICA.</p>
+                            <p><strong style="color:#34d399">28.8</strong> PROMOÇÃO DA SAÚDE E PRÁTICAS CORPORAIS.</p>
+                            <p><strong style="color:#34d399">28.9</strong> PREVENÇÃO DO TABAGISMO.</p>
+                            <p><strong style="color:#34d399">28.10</strong> EXPANSÃO DA APS E INFRAESTRUTURA.</p>
+                            <p><strong style="color:#34d399">28.11</strong> COBERTURAS VACINAIS NA APS.</p>
+                            <p><strong style="color:#34d399">29.1</strong>  IMPLEMENTAR AÇÕES QUE FORTALEÇAM A QUALIDADE DE VIDA, CAPACITAÇÃO E PROGRASSÃO NA CARREIRA DOS SERVIDORES.</p>
+                            <p><strong style="color:#34d399">30.1</strong>  AMPLIAR NÚMERO DE INSTITUIÇÕES DE ENSINO PARCEIRAS.</p>
+                        </div>
+                    </div>
+                    <div class="pnl">
+                        <div class="pnl-title">INDICADORES POR ÁREA</div>
+                        <div class="donut-wrap">
+                            <div class="donut-center">
+                                <canvas id="cDonut" role="img"
+                                    aria-label="Gráfico de rosca com 70 indicadores por área">70 indicadores
+                                    distribuídos por área.</canvas>
+                                <div class="donut-num"><span class="big">70</span><span class="sm">INDICADORES</span>
+                                </div>
+                            </div>
+                            <div class="donut-legend" id="donutLeg"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row3">
+                    <div class="pnl">
+                        <div class="pnl-title">OBJETIVOS POR ÁREA</div>
+                        <div style="position:relative;height:260px">
+                            <canvas id="cBarArea" role="img" aria-label="Objetivos por área de saúde">Objetivos por
+                                área.</canvas>
+                        </div>
+                    </div>
+                    
+                <div class="pnl">
+                    <div class="pnl-title">DIRETRIZES</div>
+                    <div class="dir-list">
+                        <p><strong>D.1</strong> AMPLIAR O ACESSO, A QUALIDADE E A RESOLUBILIDADE DA ATENÇÃO ESPECIALIZADA NO MUNICÍPIO.</p>
+                        <p><strong>D.2</strong> FORTALECER A ATENÇÃO DOMICILIAR COMO ESTRATÉGIA DE CUIDADO CONTINUADO E DESOSPITALIZAÇÃO.</p>
+                        <p><strong>D.3</strong> AMPLIAR AÇÕES DE PREVENÇÃO, DIAGNÓSTICO E CUIDADO INTEGRAL EM SAÚDE PÚBLICA PRIORITÁRIA.</p>
+                        <p><strong>D.4</strong> PROMOVER O CUIDADO HUMANIZADO E ESPECIALIZADO ÀS PESSOAS COM ESTOMIA.</p>
+                        <p><strong>D.5</strong> APRIMORAR A QUALIDADE E A GESTÃO DOS SERVIÇOS DE DIAGNÓSTICO LABORATORIAL.</p>
+                        <p><strong>D.6</strong> MELHORAR A INFRAESTRUTURA DOS SERVIÇOS DE ATENÇÃO ESPECIALIZADA.</p>
+                        <p><strong>D.7</strong> QUALIFICAR A ASSISTÊNCIA FARMACÊUTICA NO MUNICÍPIO, AMPLIANDO O ACESSO, A ESTRUTURA E A GESTÃO EFICIENTE DO CUIDADO COM MEDICAMENTOS.</p>
+                        <p><strong>D.8</strong> FORTALECER A ATENÇÃO ODONTOLÓGICA NA ATENÇÃO PRIMÁRIA E ESPECIALIZADA, GARANTINDO ACESSO E RESOLUTIVO.</p>
+                        <p><strong>D.9</strong> AMPLIAR E QUALIFICAR A REDE DE ATENÇÃO PSICOSSOCIAL (RAPS) NO MUNICÍPIO.</p>
+                        <p><strong>D.10</strong> FORTALECER A QUALIFICAÇÃO PERMANENTE DA RAPS.</p>
+                        <p><strong>D.11</strong> AMPLIAR O CUIDADO TERRITORIAL E A INTEGRAÇÃO DA SAÚDE MENTAL COM A ATENÇÃO PRIMÁRIA.</p>
+                        <p><strong>D.12</strong> VALORIZAR A SAÚDE MENTAL DOS TRABALHADORES DA REDE PÚBLICA.</p>
+                        <p><strong>D.13</strong> PROMOVER AÇÕES DE COMUNICAÇÃO, CONVIVÊNCIA E PARTICIPAÇÃO SOCIAL EM SAÚDE MENTAL.</p>
+                        <p><strong>D.14</strong> QUALIFICAR A GESTÃO E A ORGANIZAÇÃO DO AMBULATÓRIO DE ATENÇÃO ESPECIALIZADA.</p>
+                        <p><strong>D.15</strong> ESTRUTURAR E AMPLIAR AS LINHAS DE CUIDADO DO AAE.</p>
+                        <p><strong>D.16</strong> GARANTIR ACESSO EQUITATIVO E REGIONALIZADO AO AAE.</p>
+                        <p><strong>D.17</strong> IMPLEMENTAR E QUALIFICAR O PROCESSO DE ORGANIZAÇÃO DA OFERTA DE CUIDADOS INTEGRADOS (OCI).</p>
+                        <p><strong>D.18</strong> FORTALECER AS AÇÕES DE SAÚDE AMBIENTAL, VIGILÂNCIA DE DESASTRES E EMERGÊNCIAS EM SAÚDE PÚBLICA.</p>
+                        <p><strong>D.19</strong> FORTALECER A VIGILÂNCIA DE ZOONOSES, ARBOVIROSES E SAÚDE PÚBLICA.</p>
+                        <p><strong>D.20</strong> ESTRUTURAR A VIGILÂNCIA LABORATORIAL E REGIONAL.</p>
+                        <p><strong>D.21</strong> GARANTIR NOTIFICAÇÃO, INVESTIGAÇÃO E REGISTRO OPORTUNO DE AGRAVOS E DOENÇAS.</p>
+                        <p><strong>D.22</strong> GARANTIR ALTA COBERTURA VACINAL E MONITORAMENTO DE IMUNIZAÇÕES.</p>
+                        <p><strong>D.23</strong> IMPLEMENTAR AÇÕES DE EDUCAÇÃO, MOBILIZAÇÃO SOCIAL E COMUNICAÇÃO EM SAÚDE.</p>
+                        <p><strong>D.24</strong> FORTALECER PROTOCOLOS, ANÁLISES E GESTÃO DA VIGILÂNCIA EPIDEMIOLÓGICA.</p>
+                        <p><strong>D.25</strong> FORTALECER A ESTRUTURA E OPERACIONALIZAÇÃO DA VIGILÂNCIA SANITÁRIA MUNICIPAL.</p>
+                        <p><strong>D.26</strong> GARANTIR TRANSPORTE SANITÁRIO EFICIENTE, SEGURO E HUMANIZADO PARA A POPULAÇÃO USUÁRIA DOS SERVIÇOS DE SAÚDE.</p>
+                        <p><strong>D.27</strong> FORTALECER A REGULAÇÃO, AUDITORIA E GESTÃO EFICIENTE DOS RECURSOS EM SAÚDE PARA GARANTIR O ACESSO QUALIFICADO E O USO RACIONAL DOS SERVIÇOS.</p>
+                        <p><strong>D.28</strong> FORTALECER A ATENÇÃO PRIMÁRIA À SAÚDE E A PROMOÇÃO DA SAÚDE.</p>
+                        <p><strong>D.29</strong> PROMOÇÃO DO DESENVOLVIMENTO, DA VALORIZAÇÃO E DO BEM-ESTAR DOS SERVIDORES MUNICIPAIS.</p>
+                        <p><strong>D.30</strong> FORTALECER A INTEGRAÇÃO ENSINO-SERVIÇO PARA QUALIFICAÇÃO PROFISSIONAL E MELHORIA DA ATENÇÃO À SAÚDE.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="script.js"></script>
+    </body>
+</html>
