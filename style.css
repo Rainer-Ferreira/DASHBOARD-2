@@ -1,0 +1,349 @@
+  :root {
+      --bg: #0f1623;
+      --panel: #182035;
+      --panel2: #1e2a42;
+      --bord: rgba(255, 255, 255, .07);
+      --txt: #e8f0fe;
+      --muted: #7a8fb5;
+      --cyan: #00d4ff;
+      --blue: #4d9fff;
+      --purple: #a855f7;
+      --pink: #f472b6;
+      --green: #34d399;
+      --orange: #fb923c;
+      --teal: #2dd4bf
+  }
+
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+  }
+
+  body {
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--txt);
+      color: var(--txt);
+      min-height: 100vh;
+      font-size: 13px
+  }
+
+  .layout {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      min-height: 100vh
+  }
+
+  .sidebar {
+      background: #0d1220;
+      border-right: 1px solid var(--bord);
+      padding: 20px 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px
+  }
+
+  .sidebar .logo {
+      padding: 0 16px 20px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--cyan);
+      border-bottom: 1px solid var(--bord);
+      margin-bottom: 8px
+  }
+
+  .sidebar .logo span {
+      display: block;
+      font-size: 9px;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 2px
+  }
+
+  .nav-item {
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--muted);
+      cursor: pointer;
+      border-left: 3px solid transparent;
+      transition: all .15s;
+      font-size: 11px
+  }
+
+  .nav-item:hover {
+      color: var(--txt);
+      background: rgba(255, 255, 255, .04)
+  }
+
+  .nav-item.active {
+      color: var(--cyan);
+      border-left-color: var(--cyan);
+      background: rgba(0, 212, 255, .08)
+  }
+
+  .main {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden
+  }
+
+  .topbar {
+      background: var(--panel);
+      border-bottom: 1px solid var(--bord);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap
+  }
+
+  .topbar h1 {
+      font-size: 14px;
+      font-weight: 600
+  }
+
+  .topbar h1 span {
+      color: var(--cyan)
+  }
+
+  .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap
+  }
+
+  .fg {
+      display: flex;
+      flex-direction: column;
+      gap: 2px
+  }
+
+  .fg label {
+      font-size: 9px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .06em
+  }
+
+  .fg select {
+      background: var(--panel2);
+      border: 1px solid var(--bord);
+      color: var(--txt);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      outline: none;
+      cursor: pointer
+  }
+
+  .content {
+      flex: 1;
+      padding: 14px 20px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px
+  }
+
+  .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px
+  }
+
+  .kpi {
+      border-radius: 10px;
+      padding: 14px 16px
+  }
+
+  .kpi-blue {
+      background: linear-gradient(135deg, #1a4a8a, #2563eb)
+  }
+
+  .kpi-purple {
+      background: linear-gradient(135deg, #4c1d95, #7c3aed)
+  }
+
+  .kpi-pink {
+      background: linear-gradient(135deg, #831843, #db2777)
+  }
+
+  .kpi-orange {
+      background: linear-gradient(135deg, #7c2d12, #ea580c)
+  }
+
+  .kpi-label {
+      font-size: 9px;
+      color: rgba(255, 255, 255, .65);
+      text-transform: uppercase;
+      letter-spacing: .06em
+  }
+
+  .kpi-val {
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+      margin: 4px 0 2px;
+      line-height: 1
+  }
+
+  .row2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px
+  }
+
+  .row3 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 12px
+  }
+
+  .pnl {
+      background: var(--panel);
+      border: 1px solid var(--bord);
+      border-radius: 10px;
+      padding: 14px 16px
+  }
+
+  .pnl-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--txt);
+      margin-bottom: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+  }
+
+  .pnl-title .badge {
+      font-size: 9px;
+      background: rgba(0, 212, 255, .15);
+      color: var(--cyan);
+      padding: 2px 8px;
+      border-radius: 10px;
+      white-space: nowrap
+  }
+
+  .obj-list {
+      max-height: 300px;
+      overflow-y: auto;
+      padding-right: 4px
+  }
+
+  .obj-list::-webkit-scrollbar {
+      width: 4px
+  }
+
+  .obj-list::-webkit-scrollbar-thumb {
+      background: var(--panel2);
+      border-radius: 4px
+  }
+
+  .obj-list p {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.6;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--bord)
+  }
+
+  .obj-list p:last-child {
+      border-bottom: none
+  }
+
+  .donut-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px
+  }
+
+  .donut-center {
+      position: relative;
+      width: 110px;
+      height: 110px;
+      flex-shrink: 0
+  }
+
+  .donut-num {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center
+  }
+
+  .donut-num .big {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--txt)
+  }
+
+  .donut-num .sm {
+      font-size: 9px;
+      color: var(--muted)
+  }
+
+  .donut-legend {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex: 1
+  }
+
+  .dl-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 10px;
+      color: var(--muted)
+  }
+
+  .dl-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0
+  }
+
+  .dl-val {
+      margin-left: auto;
+      font-weight: 700;
+      color: var(--txt)
+  }
+
+  .dir-list {
+      max-height: 280px;
+      overflow-y: auto;
+      padding-right: 4px
+  }
+
+  .dir-list::-webkit-scrollbar {
+      width: 4px
+  }
+
+  .dir-list::-webkit-scrollbar-thumb {
+      background: var(--panel2);
+      border-radius: 4px
+  }
+
+  .dir-list p {
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 1.6;
+      padding: 5px 0;
+      border-bottom: 1px solid var(--bord)
+  }
+
+  .dir-list p:last-child {
+      border-bottom: none
+  }
+
+  .dir-list p strong {
+      color: var(--cyan);
+      font-weight: 600
+  }
